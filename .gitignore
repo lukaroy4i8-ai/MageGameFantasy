@@ -16,3 +16,10 @@ Build/Mac/MageGame.PackageVersionCounter
 *.xcworkspace/xcuserdata/
 
 .claude/
+
+*.xcworkspace
+
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
