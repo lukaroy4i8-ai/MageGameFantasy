@@ -1,0 +1,18 @@
+# Unreal Engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# macOS
+.DS_Store
+
+# Xcode
+xcuserdata/
+
+.claude/
+Build/Mac/MageGame.PackageVersionCounter
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+
+.claude/
